@@ -10,6 +10,30 @@ hydrological verification workflows. The package is consumed as a library by sui
 repositories such as `hyve-suites`, which import `hyve_flow` at suite-build time to
 assemble ecFlow nodes and tasks.
 
+## Installation
+
+hyve-flow needs Python 3.11 or later and is published on PyPI as `hyve-flow`; the import
+name is `hyve_flow`:
+
+```shell
+pip install hyve-flow
+pip install hyve-flow==0.1.0     # pin a release
+```
+
+To install a release, branch or commit straight from GitHub instead:
+
+```shell
+pip install git+https://github.com/ecmwf/hyve-flow@0.1.0
+```
+
+`pyflow` needs the `ecflow` Python bindings, which are not distributed on PyPI. At ECMWF
+they come from the ecflow module (`module load ecflow`); elsewhere, install ecFlow
+separately and make its Python bindings importable.
+
+The dependencies of the task scripts are a `uv` dependency group (`scripts`), not a package
+extra, so `pip install hyve-flow[scripts]` does not work. To get them for local work, clone
+the repository and run `uv sync --group scripts` (see Development below).
+
 ## Development
 
 The project uses [uv](https://docs.astral.sh/uv/) for dependency management. The
