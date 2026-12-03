@@ -17,7 +17,7 @@ import shutil
 import subprocess as sp
 import sys
 import tarfile
-from datetime import date, datetime, timedelta
+from datetime import date, datetime
 from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import Mock
@@ -716,7 +716,7 @@ hindcast_years: 2
 bracket_size: 1
 remapping:
   ObsID: station
-"""  # noqa: E501
+"""
 
 
 def _glofas_v5_config(tmp_path, members):
@@ -736,7 +736,7 @@ steps: 46
 hindcast_years: 2
 bracket_size: 1
 remapping:
-"""  # noqa: E501
+"""
 
 
 def _use_tools(monkeypatch, tmp_path, merge):
