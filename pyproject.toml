@@ -29,7 +29,7 @@ dynamic = ["version", "readme"]
 
 # Only what `import hyve_flow` needs. The task scripts under hyve_flow/scripts/
 # run in the separately provisioned task environment, so their imports belong in
-# the `scripts` extra below rather than here.
+# the `scripts` dependency group below rather than here.
 dependencies = [
     "pyflow-workflow-generator",
     "pyflow-wellies",
@@ -55,9 +55,11 @@ test = [
 scripts = [
     "annotated-types",
     "conflator",
+    "dask",
     "earthkit-data",
     "earthkit-time",
     "hydro-verification",
+    "netCDF4",
     "pydantic",
     "xarray",
 ]

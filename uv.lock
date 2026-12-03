@@ -912,9 +912,11 @@ dev = [
 scripts = [
     { name = "annotated-types" },
     { name = "conflator" },
+    { name = "dask" },
     { name = "earthkit-data" },
     { name = "earthkit-time" },
     { name = "hydro-verification" },
+    { name = "netcdf4" },
     { name = "pydantic" },
     { name = "xarray" },
 ]
@@ -939,9 +941,11 @@ dev = [
 scripts = [
     { name = "annotated-types" },
     { name = "conflator" },
+    { name = "dask" },
     { name = "earthkit-data" },
     { name = "earthkit-time" },
     { name = "hydro-verification" },
+    { name = "netcdf4" },
     { name = "pydantic" },
     { name = "xarray" },
 ]
